@@ -11,4 +11,6 @@
 Invariantes:
 - Ningún usuario estándar puede leer o modificar ítems, alertas o notas de otro usuario
 - Ningún producto consumido puede ser eliminado.
-- 
+- Múltiples productos distintos no pueden compartir el mismo código de barras.
+- El estado de un item solo puede ser uno de los permitidos.
+- Los valores de Nutriscore y NOVA deben estar dentro del rango permitido.
